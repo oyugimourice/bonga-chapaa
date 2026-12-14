@@ -106,28 +106,11 @@ ADMIN_PASSWORD="SecureAdmin@2026!" # Change in production!
 NEXT_PUBLIC_PAYBILL="123456"
 ```
 
-## 🗂️ Project Structure
-
-```sh
-src/
-├─ app/
-│  ├─ (user)/      # Public UI (calculator, tracker)
-│  ├─ (admin)/     # Protected dashboard
-│  └─ api/         # M-PESA webhooks
-├─ components/     # UI components
-├─ lib/            # Prisma client + M-PESA logic
-└─ types/          # TypeScript definitions
-```
-
 ## 🔒 Security Notes
 
 - Restrict inbound callbacks to official Safaricom IP ranges.
 - Log only required transaction metadata to stay DP Act compliant.
 - Enforce idempotency via unique `mpesaReceiptNumber`.
-
-## 📜 License
-
-MIT — built with ❤️ for the Kenyan fintech ecosystem.
 
 ## ☁️ Deployment (Vercel + Neon)
 
